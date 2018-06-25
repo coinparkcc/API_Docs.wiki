@@ -329,7 +329,6 @@ body: {
     account_type,   //账户类型，0-普通账户，1-信用账户
     order_type,     //交易类型，1-市价单，2-限价单
     order_side,     //交易方向，1-买，2-卖
-    pay_bix,        //是否bix抵扣手续费，0-不抵扣，1-抵扣
     price,          //委托价格
     amount,         //委托数量
     money,          //委托金额(order_type=1时需要)
