@@ -327,11 +327,10 @@ index: 12345,       //随机数，int类型，批量时唯一标识某个cmd
 body: {
     pair,           //交易对, BIX_BTC, BIX_ETH, ...
     account_type,   //账户类型，0-普通账户，1-信用账户
-    order_type,     //交易类型，1-市价单，2-限价单
+    order_type,     //交易类型，2-限价单
     order_side,     //交易方向，1-买，2-卖
     price,          //委托价格
     amount,         //委托数量
-    money,          //委托金额(order_type=1时需要)
 }
 
 返回结果：
@@ -386,7 +385,7 @@ body: {
                 "coin_symbol":"LTC",                    //交易币种
                 "currency_symbol":"BTC",                //定价币种
                 "order_side":2,                         //交易方向，1-买，2-卖
-                "order_type":2,                         //订单类型，1-市价单，2-限价单
+                "order_type":2,                         //订单类型，2-限价单
                 "price":"0.00900000",                   //委托价格，市价单是0
                 "amount":"1.00000000",                  //委托数量，市价买单是0
                 "money":"0.00900000",                   //委托金额，市价卖单是0
@@ -430,7 +429,7 @@ body: {
                 "coin_symbol":"LTC",                    //交易币种
                 "currency_symbol":"BTC",                //定价币种
                 "order_side":2,                         //交易方向，1-买，2-卖
-                "order_type":2,                         //订单类型，1-市价单，2-限价单
+                "order_type":2,                         //订单类型，2-限价单
                 "price":"0.00900000",                   //委托价格，市价单是0
                 "amount":"1.00000000",                  //委托数量，市价买单是0
                 "money":"0.00900000",                   //委托金额，市价卖单是0
@@ -465,7 +464,7 @@ body: {
          "coin_symbol":"LTC",                    //交易币种
          "currency_symbol":"BTC",                //定价币种
          "order_side":2,                         //交易方向，1-买，2-卖
-         "order_type":2,                         //订单类型，1-市价单，2-限价单
+         "order_type":2,                         //订单类型，2-限价单
          "price":"0.00900000",                   //委托价格，市价单是0
          "amount":"1.00000000",                  //委托数量，市价买单是0
          "money":"0.00900000",                   //委托金额，市价卖单是0
@@ -506,7 +505,7 @@ body: {
                 "coin_symbol":"LTC",                        //交易币种
                 "currency_symbol":"BTC",                    //定价币种
                 "order_side":2,                             //交易方向，1-买，2-卖
-                "order_type":2,                             //订单类型，1-市价单，2-限价单
+                "order_type":2,                             //订单类型，2-限价单
                 "price":"0.00886500",                       //成交价格
                 "amount":"1.00000000",                      //成交量
                 "money":"0.00886500",                       //成交额，单位是定价币种
