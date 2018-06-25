@@ -332,7 +332,7 @@ body: {
     pay_bix,        //是否bix抵扣手续费，0-不抵扣，1-抵扣
     price,          //委托价格
     amount,         //委托数量
-    money,          //委托金额
+    money,          //委托金额(order_type=1时需要)
 }
 
 返回结果：
