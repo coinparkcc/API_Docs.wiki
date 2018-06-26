@@ -326,7 +326,7 @@ cmd: "orderpending/trade",
 index: 12345,       //随机数，int类型，批量时唯一标识某个cmd
 body: {
     pair,           //交易对, BIX_BTC, BIX_ETH, ...
-    account_type,   //账户类型，0-普通账户，1-信用账户
+    account_type,   //账户类型，0-普通账户
     order_type,     //交易类型，2-限价单
     order_side,     //交易方向，1-买，2-卖
     price,          //委托价格
@@ -364,7 +364,7 @@ POST https://api.coinpark.cc/v1/orderpending
 cmd: "orderpending/orderPendingList"
 body: {
     [pair],           //交易对,兼容参数
-    [account_type],   //账户类型，0-普通账户，1-信用账户
+    [account_type],   //账户类型，0-普通账户
     page,             //第几页，从1开始
     size              //要几条
     [coin_symbol]     //交易币种
@@ -381,7 +381,7 @@ body: {
             {
                 "id":159,
                 "createdAt": 1512756997000,
-                "account_type":0,                       //账户类型 0-普通账户，1-信用账户
+                "account_type":0,                       //账户类型 0-普通账户
                 "coin_symbol":"LTC",                    //交易币种
                 "currency_symbol":"BTC",                //定价币种
                 "order_side":2,                         //交易方向，1-买，2-卖
@@ -407,7 +407,7 @@ POST https://api.coinpark.cc/v1/orderpending
 cmd: "orderpending/pendingHistoryList"
 body: {
     [pair],           //交易对,兼容参数
-    [account_type],   //账户类型，0-普通账户，1-信用账户
+    [account_type],   //账户类型，0-普通账户
     page,             //第几页，从1开始
     size              //要几条
     [coin_symbol]     //交易币种
@@ -425,7 +425,7 @@ body: {
             {
                 "id":159,
                 "createdAt": 1512756997000,
-                "account_type":0,                       //账户类型 0-普通账户，1-信用账户
+                "account_type":0,                       //账户类型 0-普通账户
                 "coin_symbol":"LTC",                    //交易币种
                 "currency_symbol":"BTC",                //定价币种
                 "order_side":2,                         //交易方向，1-买，2-卖
@@ -459,7 +459,7 @@ body: {
     "result":{
         "id":159,
          "createdAt": 1512756997000,
-         "account_type":0,                       //账户类型 0-普通账户，1-信用账户
+         "account_type":0,                       //账户类型 0-普通账户
          "pair":"LTC_BTC",                       //交易对
          "coin_symbol":"LTC",                    //交易币种
          "currency_symbol":"BTC",                //定价币种
@@ -484,7 +484,7 @@ POST https://api.coinpark.cc/v1/orderpending
 cmd: "orderpending/orderHistoryList"
 body: {
     [pair],           //交易对,兼容参数
-    [account_type],   //账户类型，0-普通账户，1-信用账户
+    [account_type],   //账户类型，0-普通账户
     page,             //第几页，从1开始
     size              //要几条
     [coin_symbol]     //交易币种
@@ -501,7 +501,7 @@ body: {
             {
                 "id":228,
                 "createdAt": 1512756997000,
-                "account_type":0,                           //账户类型 0-普通账户，1-信用账户
+                "account_type":0,                           //账户类型 0-普通账户
                 "coin_symbol":"LTC",                        //交易币种
                 "currency_symbol":"BTC",                    //定价币种
                 "order_side":2,                             //交易方向，1-买，2-卖

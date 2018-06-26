@@ -4,13 +4,13 @@
 
 ### 申请apikey ###
 * 登陆 https://www.coinpark.cc/
-* 个人中心 -> API管理
-* 根据提示生成 key 和 secret，请秘密保存
+* 账户信息 -> API
+* 根据提示生成 apikey 和 secret，请秘密保存
 
 ### 设置apikey操作权限 ###
 
 * 登陆 https://www.coinpark.cc/
-* 个人中心 -> API管理 -> 编辑
+* 账户信息 -> API -> 编辑
 * 设置 apikey 权限
 
 ### 应用apikey ###
@@ -28,11 +28,11 @@ PARAMS:
 ```
 说明：
 	apipath: api请求路径。如：https://api.coinpark.cc/v1/user
-	cmds: 请求的 api 参数信息
-		cmd: 请求具体的api路径参数，参考下面的 cmd 列表
-		body: cmd 对应的参数，参考下面的 cmd 列表
+	cmds: 请求的 api 参数信息, 数组类型, 调用时先序列化
+		cmd: 请求具体的api路径参数，请参考API_Reference
+		body: cmd 对应的参数，请参考API_Reference
 	apikey: 系统生成的 apikey
-	sign: 通过 secret 对 cmds 进行 md5 转换后的结果，作为签名
+	sign: 通过 secret 对 cmds 的签名结果
 ```
 
 * 生成 sign 方法
@@ -41,6 +41,6 @@ PARAMS:
 // node.js
 	var CryptoJS = require("crypto-js");
 	var secret = '7b58254791ada6c0194e6341953f862aff9a91b5';
-	var cmds = '[{"cmd":"user/userInfo","body":{}}]';
+	var cmds = JSON.stringify([{"cmd":"user/userInfo","body":{}}]);
 	var sign = CryptoJS.HmacMD5(cmds, secret).toString();//6a21e39e3f68b6fc2227c4074c7e6a6c
 ```
