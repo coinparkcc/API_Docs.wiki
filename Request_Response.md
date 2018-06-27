@@ -4,32 +4,31 @@ POST API支持批量请求，参数规范如下。
 
 ```
 {
-	cmds: [
-		{
-			cmd: 'v1/user',
-			body: {
-                            "name": "xxxx"
-			}
-		},
-		{
-			cmd: 'name2',
-			body: {
-				//params2
-			}
-		}，
-		......
-	]，
-	apikey:"**************",
-	sign:"**************"
+    cmds: [
+        {
+            cmd: 'v1/user',
+            body: {
+                "name": "xxxx"
+            }
+        },
+        {
+            cmd: 'path2',
+            body: {
+                //params2
+            }
+        }
+    ],
+    apikey: "**************",
+    sign: "**************"
 }
 ```
 ```
 说明：
-	cmds: api请求列表，支持批量请求（注意：必须是string类型）
-        cmd: 某个请求api名称
-	body: 某个api请求具体参数
-        apikey: CoinPark官网申请的apikey
-        sign: 签名
+	cmds: 请求的 api 参数信息, 数组类型, 调用时先序列化
+		cmd: 请求具体的api路径参数，请参考API_Reference
+		body: cmd 对应的参数，请参考API_Reference
+	apikey: 系统生成的 apikey
+	sign: 通过 secret 对 cmds 的签名结果
 ```
 
 * 请求失败返回格式

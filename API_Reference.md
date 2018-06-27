@@ -226,13 +226,17 @@ body: {
 返回结果：
 {
     "result":{
+        "pair":"BIX_BTC",           //交易对
         "buy":"0.00582132",         //最新买一价
+        "buy_amount":"1",           //买一量
         "high":"0.00778847",        //24h最高价
         "last":"0.00582156",        //最新成交价
         "low":"0.00540611",         //24h最低价
         "sell":"0.00582152",        //最新卖一价
+        "sell_amount":"1",           //卖一量
         "timestamp":1510983122665,  //时间戳
         "vol":"70.50811953"         //24h成交量
+        "percent":"+10.02%"         //24h涨跌幅
         "last_cny":"621.53",        //最新成交价，cny计价
         "last_usd":"93.93"          //最新成交价，usd计价
     },
@@ -363,13 +367,13 @@ POST https://api.coinpark.cc/v1/orderpending
 请求参数：
 cmd: "orderpending/orderPendingList"
 body: {
-    [pair],           //交易对,兼容参数
-    [account_type],   //账户类型，0-普通账户
+    pair,             //可选，交易对, 兼容参数
+    account_type,     //可选，账户类型，0-普通账户
     page,             //第几页，从1开始
-    size              //要几条
-    [coin_symbol]     //交易币种
-    [currency_symbol] //定价币种
-    [order_side]      //交易方向，1-买，2-卖
+    size,             //要几条
+    coin_symbol,      //可选，交易币种
+    currency_symbol,  //可选，定价币种
+    order_side        //可选，交易方向，1-买，2-卖
 }
 
 返回结果：
@@ -406,14 +410,14 @@ POST https://api.coinpark.cc/v1/orderpending
 请求参数：
 cmd: "orderpending/pendingHistoryList"
 body: {
-    [pair],           //交易对,兼容参数
-    [account_type],   //账户类型，0-普通账户
+    pair,             //可选，交易对, 兼容参数
+    account_type,     //可选，账户类型，0-普通账户
     page,             //第几页，从1开始
-    size              //要几条
-    [coin_symbol]     //交易币种
-    [currency_symbol] //定价币种
-    [order_side]      //交易方向，1-买，2-卖
-    [hide_cancel]     //隐藏已撤销订单，0-不隐藏，1-隐藏
+    size,             //要几条
+    coin_symbol,      //可选，交易币种
+    currency_symbol,  //可选，定价币种
+    order_side        //可选，交易方向，1-买，2-卖
+    hide_cancel       //可选，隐藏已撤销订单，0-不隐藏，1-隐藏
 }
 
 返回结果：
@@ -483,13 +487,13 @@ POST https://api.coinpark.cc/v1/orderpending
 请求参数：
 cmd: "orderpending/orderHistoryList"
 body: {
-    [pair],           //交易对,兼容参数
-    [account_type],   //账户类型，0-普通账户
+    pair,             //可选，交易对, 兼容参数
+    account_type,     //可选，账户类型，0-普通账户
     page,             //第几页，从1开始
-    size              //要几条
-    [coin_symbol]     //交易币种
-    [currency_symbol] //定价币种
-    [order_side]      //交易方向，1-买，2-卖
+    size,             //要几条
+    coin_symbol,      //可选，交易币种
+    currency_symbol,  //可选，定价币种
+    order_side        //可选，交易方向，1-买，2-卖
 }
 
 返回结果：
