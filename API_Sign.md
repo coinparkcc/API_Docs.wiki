@@ -3,13 +3,13 @@
 限速策略：api请求 6次/秒。
 
 ### 申请apikey ###
-* 登陆 https://www.coinpark.cc/
+* 登陆 https://www.coinpark.com/
 * 账户信息 -> API
 * 根据提示生成 apikey 和 secret，请秘密保存
 
 ### 设置apikey操作权限 ###
 
-* 登陆 https://www.coinpark.cc/
+* 登陆 https://www.coinpark.com/
 * 账户信息 -> API -> 编辑
 * 设置 apikey 权限
 
@@ -27,7 +27,7 @@ PARAMS:
 ```
 ```
 说明：
-	apipath: api请求路径。如：https://api.coinpark.cc/v1/user
+	apipath: api请求路径。如：https://api.coinpark.com/v1/user
 	cmds: 请求的 api 参数信息, 数组类型, 调用时先序列化
 		cmd: 请求具体的api路径参数，请参考API_Reference
 		body: cmd 对应的参数，请参考API_Reference
