@@ -1,6 +1,6 @@
 ## 市场行情(不需要apikey)
 ### 网络测试
-* GET https://api.coinpark.cc/v1/public?cmd=ping
+* GET https://api.coinpark.com/v1/public?cmd=ping
 ```
 返回结果：
 {
@@ -10,8 +10,8 @@
 ```
 
 ### 查询交易对
-* GET https://api.coinpark.cc/v1/mdata?cmd=pairList
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=pairList
+* POST https://api.coinpark.com/v1/mdata
 ```
 请求参数：
 cmd: "api/pairList"
@@ -29,8 +29,8 @@ body: {
 }
 ```
 ### 查询k线
-* GET https://api.coinpark.cc/v1/mdata?cmd=kline&pair=BIX_BTC&period=1min&size=10
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=kline&pair=BIX_BTC&period=1min&size=10
+* POST https://api.coinpark.com/v1/mdata
 ```
 请求参数：
 cmd: "api/kline"
@@ -64,8 +64,8 @@ body: {
 }
 ```
 ### 查询全币种市场行情
-* GET https://api.coinpark.cc/v1/mdata?cmd=marketAll
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=marketAll
+* POST https://api.coinpark.com/v1/mdata
 ```
 请求参数：
 cmd: "api/marketAll"
@@ -116,8 +116,8 @@ body: {
 }
 ```
 ### 查询单币种市场行情
-* GET https://api.coinpark.cc/v1/mdata?cmd=market&pair=BIX_BTC
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=market&pair=BIX_BTC
+* POST https://api.coinpark.com/v1/mdata
 ```
 请求参数：
 cmd: "api/market"
@@ -149,8 +149,8 @@ body: {
 }
 ```
 ### 查询市场深度
-* GET https://api.coinpark.cc/v1/mdata?cmd=depth&pair=BIX_BTC&size=10
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=depth&pair=BIX_BTC&size=10
+* POST https://api.coinpark.com/v1/mdata
 ```
 请求参数：
 cmd: "api/depth"
@@ -182,8 +182,8 @@ body: {
 }
 ```
 ### 查询成交记录
-* GET https://api.coinpark.cc/v1/mdata?cmd=deals&pair=BIX_BTC&size=10
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=deals&pair=BIX_BTC&size=10
+* POST https://api.coinpark.com/v1/mdata
 ```
 请求参数：
 cmd: "api/deals"
@@ -214,8 +214,8 @@ body: {
 }
 ```
 ### 查询市场ticker
-* GET https://api.coinpark.cc/v1/mdata?cmd=ticker&pair=BIX_BTC
-* POST https://api.coinpark.cc/v1/mdata
+* GET https://api.coinpark.com/v1/mdata?cmd=ticker&pair=BIX_BTC
+* POST https://api.coinpark.com/v1/mdata
 ```
 请求参数：
 cmd: "api/ticker"
@@ -245,7 +245,7 @@ body: {
 ```
 ## 用户资产信息(需要apikey)
 ### 普通账户资产
-POST https://api.coinpark.cc/v1/transfer
+POST https://api.coinpark.com/v1/transfer
 ```
 请求参数：
 cmd: "transfer/assets"
@@ -298,7 +298,7 @@ body: {
 }
 ```
 ### 提现信息
-POST https://api.coinpark.cc/v1/transfer
+POST https://api.coinpark.com/v1/transfer
 ```
 请求参数：
 cmd: "transfer/withdrawInfo",
@@ -323,7 +323,7 @@ body: {
 
 ## 交易(需要apikey)
 ### 下单
-POST https://api.coinpark.cc/v1/orderpending
+POST https://api.coinpark.com/v1/orderpending
 ```
 请求参数：
 cmd: "orderpending/trade",
@@ -345,7 +345,7 @@ body: {
 }
 ```
 ### 撤单
-POST https://api.coinpark.cc/v1/orderpending
+POST https://api.coinpark.com/v1/orderpending
 ```
 请求参数：
 cmd: "orderpending/cancelTrade"
@@ -362,7 +362,7 @@ body: {
 }
 ```
 ### 当前委托
-POST https://api.coinpark.cc/v1/orderpending
+POST https://api.coinpark.com/v1/orderpending
 ```
 请求参数：
 cmd: "orderpending/orderPendingList"
@@ -405,7 +405,7 @@ body: {
 ```
 
 ### 历史委托
-POST https://api.coinpark.cc/v1/orderpending
+POST https://api.coinpark.com/v1/orderpending
 ```
 请求参数：
 cmd: "orderpending/pendingHistoryList"
@@ -450,7 +450,7 @@ body: {
 ```
 
 ### 委托单详情
-POST https://api.coinpark.cc/v1/orderpending
+POST https://api.coinpark.com/v1/orderpending
 ```
 请求参数：
 cmd: "orderpending/order"
@@ -482,7 +482,7 @@ body: {
 ```
 
 ### 成交明细
-POST https://api.coinpark.cc/v1/orderpending
+POST https://api.coinpark.com/v1/orderpending
 ```
 请求参数：
 cmd: "orderpending/orderHistoryList"
