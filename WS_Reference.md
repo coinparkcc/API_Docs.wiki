@@ -1,7 +1,7 @@
 
-## WebSocket API 订阅 {#t0}
+## WebSocket API 订阅
 
-## 订阅 Kline 数据 {#t1}
+## 订阅 Kline 数据
 
 * channel: bibox_sub_spot_$pair_kline_$period
 
@@ -127,7 +127,7 @@
 }
 ```
 
-## 订阅 Market 数据 {#t2}
+## 订阅 Market 数据
 
 * channel: bibox_sub_spot_ALL_ALL_market
 
@@ -228,7 +228,7 @@ data 说明
 }]
 ```
 
-## 请求 Depth 数据 {#t3}
+## 请求 Depth 数据
 
 * channel: bibox_sub_spot_$pair_depth
 
@@ -333,7 +333,7 @@ data说明
 }]
 ```
 
-## 订阅 Deals 数据 {#t4}
+## 订阅 Deals 数据
 
 * channel: bibox_sub_spot_$pair_deals
 
@@ -421,7 +421,7 @@ data说明
 }]
 ```
 
-## 订阅 Ticker 数据 {#t5}
+## 订阅 Ticker 数据
 
 * channel: bibox_sub_spot_$pair_ticker
 
@@ -515,7 +515,7 @@ data说明
 }]
 ```
 
-## 订阅 Login 数据 {#t6}
+## 订阅 Login 数据
 
 * channel: bibox_sub_spot_ALL_ALL_login
 
@@ -530,8 +530,8 @@ data说明
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| apikey       | true  | string | 您在Bibox交易所申请的apikey                |       | |
-| sign       | true  | string | 使用您在Bibox交易所申请的apisecret对整个请求数据进行签名                |       | |
+| apikey       | true  | string | 您在交易所申请的apikey                |       | |
+| sign       | true  | string | 使用您在交易所申请的apisecret对整个请求数据进行签名                |       | |
 
 注：订阅Login会推送与用户有关的消息，包括：资产，委托单，成交历史
 
