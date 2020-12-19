@@ -1,6 +1,6 @@
-# WebSocket API 说明 {#t0}
+# WebSocket API 说明
 
-## WebSocket API简介 {#t1}
+## WebSocket API简介
 
 WebSocket协议是基于TCP的一种新的网络协议。它实现了客户端与服务器之间在单个 tcp 连接上的全双工通信，由服务器主动发送信息给客户端，减少了频繁的身份验证等不必要的开销。其最大优点有两个：
 
@@ -17,13 +17,13 @@ WebSocket协议是基于TCP的一种新的网络协议。它实现了客户端�
 
 ## 请求与订阅说明
 
-### 1. 访问地址 {#t2}
+### 1. 访问地址
 
 - Coinpark行情请求地址：wss://push.coinpark.cc/
 
 限速策略：为提高数据并发处理性能，一个Websocket连接允许最多20个channel订阅，如果您有大量订阅的需求，可以创建多个Websocket连接。
 
-### 2. 数据压缩 {#t3}
+### 2. 数据压缩
 WebSocket API 返回的所有数据都进行了 GZIP 压缩，需要 client 在收到数据之后解压，推荐使用pako。（[【pako】](https://github.com/nodeca/pako) 是一个支持压缩和解压 GZIP 的库）
 
 注：Server对压缩的数据进行一次BASE64编码，Client解压前需要先解码BASE64.
@@ -40,10 +40,10 @@ let recvMsg = JSON.parse(text); // raw data
 
 ```
 
-### 3. WebSocket库 {#t4}
+### 3. WebSocket库
 [【ws】](https://github.com/websockets/ws) 是 Node.js 下的 WebSocket 库。
 
-### 4. 心跳 {#t5}
+### 4. 心跳
 WebSocket API 支持双向心跳，无论是 Server 还是 Client 都可以发起 `ping` message，对方返回 `pong` message。
 
 WebSocket Server 发送心跳：
@@ -119,7 +119,7 @@ WebSocket Server 会返回：
 注：如果Client连接频繁被Server断开，请检查Client是否回复`pong` message，确保Client能正常回应Server发起的`ping` message。
 
 
-### 5. channel格式 {#t6}
+### 5. channel格式
 
 订阅数据使用 `channel`，语法如下
 
@@ -133,7 +133,7 @@ WebSocket Server 会返回：
 
 * `$pair` 为交易对，**必须大写**，可选值： { BTC_USDT, ETH_USDT...... }
 
-### 6. 订阅数据(addChannel) {#t7}
+### 6. 订阅数据(addChannel)
 
 #### 订阅数据(addChannel)以及接收订阅数据的大致流程
 ```
@@ -280,7 +280,7 @@ data 说明
 }
 ```
 
-### 7. 取消订阅(removeChannel) {#t8}
+### 7. 取消订阅(removeChannel)
 
 #### 取消订阅的格式
 
